@@ -24,7 +24,7 @@
 ## 运行环境
 
 - Anaconda（Python 3.14.6），日常使用 Jupyter Notebook 编写和运行代码
-- 求解器：优先尝试 Gurobi 学术许可；无许可时使用 SciPy 自带的 HiGHS，并在报告中注明差异
+
 
 ## 关键参数（以正式版 / PDF v4 为准）
 
